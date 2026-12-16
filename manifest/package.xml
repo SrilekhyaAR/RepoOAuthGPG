@@ -2,6 +2,7 @@
     <version>63.0</version>
     <types>
         <members>A00</members>
+        <members>A000</members>
         <name>ApexClass</name>
     </types>
 </Package>
